@@ -1,0 +1,41 @@
+body {
+    background-color: blanchedalmond;
+}
+.blog-post-card {
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    margin: 20px auto;
+    text-align: center;
+}
+.post-image {
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid black;
+}
+.post-content {
+    padding: 15px;
+}
+.post-title, .post-excerpt {
+    margin: 15px;
+    color: green;
+
+}
+.read-more {
+    display: inline-block;
+    margin: 15px 10px 15px 10px;
+    padding: 10px 20px 10px 20px;
+    background-color: #007BFF;
+    color: black;
+    text-decoration: none;
+    border-radius: 4px;
+    
+}
+
+.read-more:hover {
+    background-color: #0056b3;
+    color: white;
+}
